@@ -1,0 +1,1 @@
+Disease-agnostic agentic AI drug discovery pipeline for longevity and mental health: comprehensive literature review of open-source tools, AI models, databases, and resources for end-to-end automated drug design from problem statement to drug candidates with manufacturing pathways

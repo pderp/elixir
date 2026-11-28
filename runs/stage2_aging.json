@@ -1,0 +1,117 @@
+{
+  "version": "1.0",
+  "seed": 42,
+  "disease": "aging",
+  "open_targets_disease_id": "unknown",
+  "open_targets_disease_name": "aging",
+  "n_targets_from_open_targets": 0,
+  "n_genes_mapped_to_kegg": 0,
+  "n_pathways_identified": 13,
+  "top_targets": [],
+  "ranked_pathways": [
+    {
+      "kegg_id": "hsa05322",
+      "name": "Literature-derived: immune",
+      "genes": [],
+      "gene_count": 0,
+      "source": "literature",
+      "enrichment_score": 0.0
+    },
+    {
+      "kegg_id": "hsa01100",
+      "name": "Literature-derived: metabolic",
+      "genes": [],
+      "gene_count": 0,
+      "source": "literature",
+      "enrichment_score": 0.0
+    },
+    {
+      "kegg_id": "hsa04213",
+      "name": "Literature-derived: SIRT",
+      "genes": [],
+      "gene_count": 0,
+      "source": "literature",
+      "enrichment_score": 0.0
+    },
+    {
+      "kegg_id": "hsa02024",
+      "name": "Literature-derived: oxidative stress",
+      "genes": [],
+      "gene_count": 0,
+      "source": "literature",
+      "enrichment_score": 0.0
+    },
+    {
+      "kegg_id": "hsa04140",
+      "name": "Literature-derived: autophagy",
+      "genes": [],
+      "gene_count": 0,
+      "source": "literature",
+      "enrichment_score": 0.0
+    },
+    {
+      "kegg_id": "hsa04210",
+      "name": "Literature-derived: apoptosis",
+      "genes": [],
+      "gene_count": 0,
+      "source": "literature",
+      "enrichment_score": 0.0
+    },
+    {
+      "kegg_id": "hsa05323",
+      "name": "Literature-derived: inflammation",
+      "genes": [],
+      "gene_count": 0,
+      "source": "literature",
+      "enrichment_score": 0.0
+    },
+    {
+      "kegg_id": "hsa04150",
+      "name": "Literature-derived: mTOR",
+      "genes": [],
+      "gene_count": 0,
+      "source": "literature",
+      "enrichment_score": 0.0
+    },
+    {
+      "kegg_id": "hsa04010",
+      "name": "Literature-derived: ERK",
+      "genes": [],
+      "gene_count": 0,
+      "source": "literature",
+      "enrichment_score": 0.0
+    },
+    {
+      "kegg_id": "hsa04110",
+      "name": "Literature-derived: cell cycle",
+      "genes": [],
+      "gene_count": 0,
+      "source": "literature",
+      "enrichment_score": 0.0
+    },
+    {
+      "kegg_id": "hsa04932",
+      "name": "Literature-derived: mitochondrial",
+      "genes": [],
+      "gene_count": 0,
+      "source": "literature",
+      "enrichment_score": 0.0
+    },
+    {
+      "kegg_id": "hsa04310",
+      "name": "Literature-derived: Wnt",
+      "genes": [],
+      "gene_count": 0,
+      "source": "literature",
+      "enrichment_score": 0.0
+    },
+    {
+      "kegg_id": "hsa04215",
+      "name": "Literature-derived: p53",
+      "genes": [],
+      "gene_count": 0,
+      "source": "literature",
+      "enrichment_score": 0.0
+    }
+  ]
+}

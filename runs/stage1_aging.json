@@ -1,0 +1,966 @@
+{
+  "version": "1.0",
+  "seed": 42,
+  "disease": "aging",
+  "n_papers_searched": 58,
+  "n_relations_extracted": 52,
+  "n_unique_genes": 85,
+  "n_unique_pathways": 16,
+  "n_unique_targets": 12,
+  "all_genes": [
+    "APOE",
+    "CNS",
+    "Contemporary",
+    "ECH-Associating",
+    "Expressed",
+    "Keap1-Nrf2",
+    "Keap1-Nrf2-ARE",
+    "Kruppel-like",
+    "NeuroTrophic",
+    "Several",
+    "Sirtuin",
+    "T-cell",
+    "WRN",
+    "age-related",
+    "anti-apoptotic",
+    "antigen",
+    "as",
+    "by",
+    "cancer",
+    "casein",
+    "catenin",
+    "common",
+    "contributing",
+    "core",
+    "cycle-related",
+    "cyclin-dependent",
+    "dependent",
+    "determining",
+    "developmental",
+    "differential",
+    "differentiation",
+    "diverse",
+    "dysregulated",
+    "effector",
+    "enriched",
+    "epigenetic",
+    "expressed",
+    "extrinsic",
+    "family",
+    "fusion",
+    "growth",
+    "include",
+    "inflammatory",
+    "insoluble",
+    "interactive",
+    "key",
+    "longevity",
+    "miR-140",
+    "mitochondrial",
+    "modulating",
+    "molecular",
+    "multiple",
+    "neurotrophic",
+    "novel",
+    "nuclear",
+    "of",
+    "other",
+    "pathogenic",
+    "personalized",
+    "powerful",
+    "prognostic",
+    "pronounced",
+    "putative",
+    "regulate",
+    "related",
+    "reporter",
+    "risk",
+    "senescence",
+    "shared",
+    "shock",
+    "signaling",
+    "single",
+    "suppressor",
+    "target",
+    "targeted",
+    "targeting",
+    "their",
+    "those",
+    "three",
+    "threonine",
+    "transcription",
+    "transduction",
+    "using",
+    "we",
+    "weighted"
+  ],
+  "all_pathways": [
+    "ERK",
+    "Nrf2",
+    "SIRT",
+    "Wnt",
+    "apoptosis",
+    "autophagy",
+    "cell cycle",
+    "immune",
+    "inflammation",
+    "mTOR",
+    "metabolic",
+    "mitochondrial",
+    "oxidative stress",
+    "p53",
+    "sirtuin",
+    "telomere"
+  ],
+  "all_targets": [
+    "activator",
+    "agonist",
+    "antagonist",
+    "antibody",
+    "biologic",
+    "clinical trial",
+    "compound",
+    "drug",
+    "inhibitor",
+    "modulator",
+    "small molecule",
+    "therapeutic"
+  ],
+  "relations": [
+    {
+      "pmid": "33262144",
+      "title": "Senescence and the SASP: many therapeutic avenues.",
+      "disease": "aging",
+      "genes": [],
+      "pathways": [
+        "cell cycle"
+      ],
+      "targets": [
+        "drug",
+        "therapeutic"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "38908367",
+      "title": "TERT activation targets DNA methylation and multiple aging hallmarks.",
+      "disease": "aging",
+      "genes": [
+        "neurotrophic",
+        "of"
+      ],
+      "pathways": [
+        "telomere",
+        "ERK",
+        "inflammation"
+      ],
+      "targets": [
+        "activator",
+        "compound"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "30279143",
+      "title": "Fisetin is a senotherapeutic that extends health and lifespan.",
+      "disease": "aging",
+      "genes": [
+        "using"
+      ],
+      "pathways": [],
+      "targets": [
+        "therapeutic"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34572131",
+      "title": "Potential Therapeutic Candidates for Age-Related Macular Degeneration (AMD).",
+      "disease": "aging",
+      "genes": [],
+      "pathways": [],
+      "targets": [
+        "therapeutic"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35346511",
+      "title": "The p53 network: cellular and systemic DNA damage responses in cancer and aging.",
+      "disease": "aging",
+      "genes": [],
+      "pathways": [
+        "p53"
+      ],
+      "targets": [],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "39259812",
+      "title": "Targeted partial reprogramming of age-associated cell states improves markers of health in mouse models of aging.",
+      "disease": "aging",
+      "genes": [],
+      "pathways": [],
+      "targets": [
+        "therapeutic"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31085557",
+      "title": "Aging Human Hematopoietic Stem Cells Manifest Profound Epigenetic Reprogramming of Enhancers That May Predispose to Leukemia.",
+      "disease": "aging",
+      "genes": [
+        "NeuroTrophic"
+      ],
+      "pathways": [
+        "mitochondrial",
+        "inflammation"
+      ],
+      "targets": [
+        "therapeutic"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40513569",
+      "title": "SIRT7 regulates NUCKS1 chromatin binding to elicit metabolic and inflammatory gene expression in senescence and liver aging.",
+      "disease": "aging",
+      "genes": [
+        "related",
+        "transcription",
+        "pronounced",
+        "cycle-related",
+        "cyclin-dependent",
+        "Kruppel-like"
+      ],
+      "pathways": [
+        "SIRT",
+        "cell cycle",
+        "metabolic",
+        "inflammation"
+      ],
+      "targets": [
+        "inhibitor"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "14645858",
+      "title": "Linking development and aging.",
+      "disease": "aging",
+      "genes": [
+        "cancer",
+        "developmental",
+        "transcription",
+        "of"
+      ],
+      "pathways": [],
+      "targets": [],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "15247014",
+      "title": "Cancer as \"rejuvenescence\".",
+      "disease": "aging",
+      "genes": [],
+      "pathways": [],
+      "targets": [
+        "drug",
+        "therapeutic"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42911744",
+      "title": "Enzyme-Targeted Therapeutics for Neurological Disorders.",
+      "disease": "aging",
+      "genes": [
+        "age-related",
+        "transcription",
+        "cyclin-dependent",
+        "inflammatory",
+        "casein",
+        "Sirtuin"
+      ],
+      "pathways": [
+        "sirtuin",
+        "SIRT",
+        "metabolic"
+      ],
+      "targets": [
+        "therapeutic"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40082357",
+      "title": "Identification of Oncogene-Induced Senescence-Associated MicroRNAs.",
+      "disease": "aging",
+      "genes": [
+        "growth",
+        "determining"
+      ],
+      "pathways": [],
+      "targets": [],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41915085",
+      "title": "Cancer and aging: complex associations and therapeutic targets.",
+      "disease": "aging",
+      "genes": [
+        "transduction",
+        "common"
+      ],
+      "pathways": [
+        "apoptosis",
+        "metabolic"
+      ],
+      "targets": [
+        "therapeutic"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41014658",
+      "title": "Mini review: Gene therapy targets for aging-associated diseases.",
+      "disease": "aging",
+      "genes": [
+        "diverse",
+        "CNS"
+      ],
+      "pathways": [],
+      "targets": [
+        "drug",
+        "therapeutic"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41406086",
+      "title": "Multi-omics analysis reveals diagnostic and therapeutic biomarkers for aging phenotypes in ulcerative colitis.",
+      "disease": "aging",
+      "genes": [
+        "regulate",
+        "extrinsic",
+        "target"
+      ],
+      "pathways": [
+        "cell cycle",
+        "telomere"
+      ],
+      "targets": [
+        "therapeutic"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25274755",
+      "title": "Therapeutic strategies to inhibit MYC.",
+      "disease": "aging",
+      "genes": [
+        "shared"
+      ],
+      "pathways": [
+        "autophagy",
+        "telomere",
+        "metabolic",
+        "inflammation"
+      ],
+      "targets": [
+        "agonist",
+        "antagonist",
+        "drug",
+        "therapeutic",
+        "clinical trial"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41484831",
+      "title": "Antisense Oligonucleotide Therapeutics Targeting Age-Related Diseases.",
+      "disease": "aging",
+      "genes": [
+        "targeted",
+        "longevity",
+        "Contemporary",
+        "family",
+        "personalized",
+        "differentiation",
+        "of"
+      ],
+      "pathways": [
+        "SIRT",
+        "telomere",
+        "mitochondrial",
+        "metabolic",
+        "inflammation"
+      ],
+      "targets": [
+        "therapeutic",
+        "biologic"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "36232738",
+      "title": "miR-140-5p and miR-140-3p: Key Actors in Aging-Related Diseases?",
+      "disease": "aging",
+      "genes": [
+        "expressed",
+        "core",
+        "weighted"
+      ],
+      "pathways": [],
+      "targets": [],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "",
+      "title": "",
+      "disease": "aging",
+      "genes": [
+        "core",
+        "enriched"
+      ],
+      "pathways": [],
+      "targets": [],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "",
+      "title": "",
+      "disease": "aging",
+      "genes": [
+        "senescence"
+      ],
+      "pathways": [],
+      "targets": [
+        "therapeutic"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "",
+      "title": "",
+      "disease": "aging",
+      "genes": [],
+      "pathways": [
+        "inflammation"
+      ],
+      "targets": [
+        "inhibitor",
+        "therapeutic",
+        "biologic"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "",
+      "title": "",
+      "disease": "aging",
+      "genes": [
+        "modulating",
+        "as",
+        "dysregulated",
+        "pathogenic",
+        "of"
+      ],
+      "pathways": [
+        "metabolic",
+        "inflammation"
+      ],
+      "targets": [
+        "drug",
+        "therapeutic"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "",
+      "title": "",
+      "disease": "aging",
+      "genes": [
+        "miR-140",
+        "powerful"
+      ],
+      "pathways": [
+        "apoptosis",
+        "inflammation"
+      ],
+      "targets": [],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40767007",
+      "title": "The APOE Gene Cluster in Normal Aging.",
+      "disease": "aging",
+      "genes": [
+        "APOE",
+        "interactive"
+      ],
+      "pathways": [],
+      "targets": [
+        "therapeutic",
+        "biologic"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "4274950",
+      "title": "Immunology and aging.",
+      "disease": "aging",
+      "genes": [],
+      "pathways": [],
+      "targets": [
+        "inhibitor",
+        "drug",
+        "therapeutic"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29350055",
+      "title": "Therapeutic strategies and nano-drug delivery applications in management of ageing Alzheimer's disease.",
+      "disease": "aging",
+      "genes": [
+        "other",
+        "those",
+        "three"
+      ],
+      "pathways": [],
+      "targets": [
+        "drug",
+        "therapeutic"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "17067771",
+      "title": "Hormesis and aging in Caenorhabditis elegans.",
+      "disease": "aging",
+      "genes": [
+        "insoluble",
+        "catenin",
+        "of"
+      ],
+      "pathways": [
+        "Wnt"
+      ],
+      "targets": [
+        "compound"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29365326",
+      "title": "rRNA-gene methylation and biological aging.",
+      "disease": "aging",
+      "genes": [
+        "target",
+        "T-cell",
+        "reporter"
+      ],
+      "pathways": [
+        "Wnt"
+      ],
+      "targets": [
+        "biologic"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31521697",
+      "title": "Targeting epigenetic machinery: Emerging novel allosteric inhibitors.",
+      "disease": "aging",
+      "genes": [],
+      "pathways": [
+        "apoptosis"
+      ],
+      "targets": [
+        "inhibitor",
+        "therapeutic",
+        "biologic"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "34840264",
+      "title": "Endothelial SIRT1 as a Target for the Prevention of Arterial Aging: Promises and Challenges.",
+      "disease": "aging",
+      "genes": [
+        "epigenetic",
+        "targeting",
+        "interactive",
+        "by",
+        "single"
+      ],
+      "pathways": [
+        "SIRT"
+      ],
+      "targets": [
+        "inhibitor",
+        "modulator",
+        "drug",
+        "therapeutic"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "22316530",
+      "title": "Targeting polymer therapeutics to bone.",
+      "disease": "aging",
+      "genes": [],
+      "pathways": [
+        "sirtuin",
+        "SIRT"
+      ],
+      "targets": [
+        "therapeutic"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "23614693",
+      "title": "Sirtuins family--recent development as a drug target for aging, metabolism, and age related diseases.",
+      "disease": "aging",
+      "genes": [],
+      "pathways": [
+        "sirtuin",
+        "SIRT"
+      ],
+      "targets": [
+        "drug",
+        "therapeutic"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "31408724",
+      "title": "mTOR: Role in cancer, metastasis and drug resistance.",
+      "disease": "aging",
+      "genes": [
+        "family",
+        "of"
+      ],
+      "pathways": [
+        "mTOR",
+        "sirtuin",
+        "SIRT"
+      ],
+      "targets": [
+        "drug",
+        "small molecule"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33167689",
+      "title": "Recent developments in autophagy-targeted therapies in cancer.",
+      "disease": "aging",
+      "genes": [
+        "growth",
+        "include",
+        "threonine"
+      ],
+      "pathways": [
+        "mTOR",
+        "autophagy"
+      ],
+      "targets": [
+        "inhibitor",
+        "therapeutic",
+        "biologic"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "42448407",
+      "title": "Small molecular therapeutic targets for neurodegenerative diseases.",
+      "disease": "aging",
+      "genes": [],
+      "pathways": [
+        "autophagy"
+      ],
+      "targets": [
+        "modulator",
+        "compound",
+        "therapeutic",
+        "clinical trial"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "27192495",
+      "title": "The Keap1-Nrf2-ARE Pathway As a Potential Preventive and Therapeutic Target: An Update.",
+      "disease": "aging",
+      "genes": [
+        "molecular",
+        "shared"
+      ],
+      "pathways": [
+        "mTOR",
+        "SIRT",
+        "Nrf2",
+        "oxidative stress",
+        "mitochondrial",
+        "inflammation"
+      ],
+      "targets": [
+        "drug",
+        "therapeutic"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41315790",
+      "title": "Mapping key mitochondrial genes in Alzheimer's disease through human tissue and iPSC derived neurons.",
+      "disease": "aging",
+      "genes": [
+        "related",
+        "Keap1-Nrf2",
+        "nuclear",
+        "Keap1-Nrf2-ARE",
+        "ECH-Associating"
+      ],
+      "pathways": [
+        "Nrf2",
+        "mitochondrial"
+      ],
+      "targets": [
+        "inhibitor",
+        "activator",
+        "drug",
+        "therapeutic",
+        "biologic"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "24294922",
+      "title": "Ewing's sarcoma cancer stem cell targeted therapy.",
+      "disease": "aging",
+      "genes": [
+        "Expressed",
+        "related",
+        "mitochondrial",
+        "key"
+      ],
+      "pathways": [
+        "oxidative stress",
+        "mitochondrial"
+      ],
+      "targets": [
+        "therapeutic",
+        "biologic"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "35212540",
+      "title": "Engineering Antibodies Targeting p16 MHC-Peptide Complexes.",
+      "disease": "aging",
+      "genes": [
+        "target",
+        "prognostic"
+      ],
+      "pathways": [
+        "immune"
+      ],
+      "targets": [
+        "drug",
+        "therapeutic"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "25658730",
+      "title": "[NADPH oxidases, Nox: new isoenzymes family].",
+      "disease": "aging",
+      "genes": [
+        "we",
+        "antigen"
+      ],
+      "pathways": [
+        "cell cycle"
+      ],
+      "targets": [
+        "biologic",
+        "antibody"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "40268198",
+      "title": "Bioengineered bacterial extracellular vesicles for targeted delivery of an osteoclastogenesis-inhibitory peptide to alleviate osteoporosis.",
+      "disease": "aging",
+      "genes": [],
+      "pathways": [],
+      "targets": [
+        "inhibitor"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "",
+      "title": "",
+      "disease": "aging",
+      "genes": [
+        "fusion"
+      ],
+      "pathways": [],
+      "targets": [
+        "therapeutic"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "21444836",
+      "title": "Association of hypertension drug target genes with blood pressure and hypertension in 86,588 individuals.",
+      "disease": "aging",
+      "genes": [
+        "their"
+      ],
+      "pathways": [],
+      "targets": [
+        "drug"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "29754179",
+      "title": "Human Aging and Cancer: Role of miRNA in Tumor Microenvironment.",
+      "disease": "aging",
+      "genes": [
+        "suppressor",
+        "risk"
+      ],
+      "pathways": [
+        "cell cycle"
+      ],
+      "targets": [],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "11212340",
+      "title": "Yeast aging research: recent advances and medical relevance.",
+      "disease": "aging",
+      "genes": [
+        "contributing"
+      ],
+      "pathways": [
+        "metabolic"
+      ],
+      "targets": [],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "33741395",
+      "title": "Senolytic targets and new strategies for clearing senescent cells.",
+      "disease": "aging",
+      "genes": [
+        "shock",
+        "effector",
+        "anti-apoptotic",
+        "antigen"
+      ],
+      "pathways": [
+        "apoptosis"
+      ],
+      "targets": [
+        "drug",
+        "therapeutic",
+        "small molecule"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "18050504",
+      "title": "Gene expression changes associated with aging in C. elegans.",
+      "disease": "aging",
+      "genes": [
+        "Several",
+        "differential",
+        "multiple",
+        "of"
+      ],
+      "pathways": [],
+      "targets": [
+        "biologic"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "15621203",
+      "title": "Yeast longevity and aging--the mitochondrial connection.",
+      "disease": "aging",
+      "genes": [
+        "nuclear",
+        "dependent",
+        "by"
+      ],
+      "pathways": [
+        "mitochondrial",
+        "metabolic"
+      ],
+      "targets": [],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "41557499",
+      "title": "The Werner syndrome RECQ helicase as a therapeutic target: new insights.",
+      "disease": "aging",
+      "genes": [
+        "WRN"
+      ],
+      "pathways": [],
+      "targets": [
+        "therapeutic"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "28041565",
+      "title": "The Fountain of Youth by Targeting Senescent Cells?",
+      "disease": "aging",
+      "genes": [
+        "novel"
+      ],
+      "pathways": [],
+      "targets": [
+        "drug",
+        "therapeutic",
+        "clinical trial"
+      ],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "",
+      "title": "",
+      "disease": "aging",
+      "genes": [
+        "target",
+        "transcription",
+        "putative"
+      ],
+      "pathways": [],
+      "targets": [],
+      "source": "pubmed"
+    },
+    {
+      "pmid": "",
+      "title": "",
+      "disease": "aging",
+      "genes": [
+        "signaling"
+      ],
+      "pathways": [],
+      "targets": [
+        "compound",
+        "therapeutic"
+      ],
+      "source": "pubmed"
+    }
+  ]
+}

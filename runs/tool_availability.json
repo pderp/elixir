@@ -1,0 +1,106 @@
+{
+  "version": "1.1",
+  "seed": 42,
+  "total_checked": 22,
+  "available": 18,
+  "missing": 4,
+  "results": {
+    "rdkit": {
+      "available": true,
+      "type": "python_package"
+    },
+    "deepchem": {
+      "available": false,
+      "type": "python_package",
+      "error": "No module named 'tensorflow'"
+    },
+    "Bio": {
+      "available": true,
+      "type": "python_package"
+    },
+    "pandas": {
+      "available": true,
+      "type": "python_package"
+    },
+    "numpy": {
+      "available": true,
+      "type": "python_package"
+    },
+    "sklearn": {
+      "available": true,
+      "type": "python_package"
+    },
+    "requests": {
+      "available": true,
+      "type": "python_package"
+    },
+    "openpyxl": {
+      "available": true,
+      "type": "python_package"
+    },
+    "matplotlib": {
+      "available": true,
+      "type": "python_package"
+    },
+    "seaborn": {
+      "available": true,
+      "type": "python_package"
+    },
+    "chembl": {
+      "available": true,
+      "type": "api",
+      "status": 200
+    },
+    "pubchem": {
+      "available": true,
+      "type": "api",
+      "status": 400
+    },
+    "open_targets": {
+      "available": true,
+      "type": "api",
+      "status": 400
+    },
+    "semantic_scholar": {
+      "available": true,
+      "type": "api",
+      "status": 429
+    },
+    "ncbi": {
+      "available": true,
+      "type": "api",
+      "status": 200
+    },
+    "uniprot": {
+      "available": true,
+      "type": "api",
+      "status": 200
+    },
+    "kegg": {
+      "available": true,
+      "type": "api",
+      "status": 200
+    },
+    "pdb": {
+      "available": true,
+      "type": "api",
+      "status": 200
+    },
+    "vina": {
+      "available": false,
+      "type": "cli_tool"
+    },
+    "gnina": {
+      "available": false,
+      "type": "cli_tool"
+    },
+    "obabel": {
+      "available": true,
+      "type": "cli_tool"
+    },
+    "aizynthcli": {
+      "available": false,
+      "type": "cli_tool"
+    }
+  }
+}
