@@ -1,0 +1,2930 @@
+{
+  "version": "1.0",
+  "seed": 42,
+  "disease": "aging",
+  "n_targets_analyzed": 28,
+  "n_with_known_drugs": 16,
+  "n_with_chembl_compounds": 28,
+  "n_with_pdb_structures": 27,
+  "ranked_targets": [
+    {
+      "symbol": "MTOR",
+      "name": "Serine/threonine-protein kinase mTOR",
+      "pathway": "mTOR",
+      "uniprot_id": "P42345",
+      "known_drugs": [
+        "rapamycin",
+        "everolimus",
+        "ridaforolimus"
+      ],
+      "open_targets": null,
+      "chembl": {
+        "chembl_target_id": "CHEMBL1075134",
+        "n_compounds": 10,
+        "compounds": [
+          {
+            "molecule_chembl_id": "CHEMBL1091665",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "3.6",
+            "activity_units": "nM",
+            "pchembl_value": "8.44"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL1091666",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "0.2",
+            "activity_units": "nM",
+            "pchembl_value": "9.70"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL1092914",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "0.6",
+            "activity_units": "nM",
+            "pchembl_value": "9.22"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL1093181",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "0.2",
+            "activity_units": "nM",
+            "pchembl_value": "9.70"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL1092034",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "1.7",
+            "activity_units": "nM",
+            "pchembl_value": "8.77"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL1092035",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "1.1",
+            "activity_units": "nM",
+            "pchembl_value": "8.96"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL1092036",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "1.9",
+            "activity_units": "nM",
+            "pchembl_value": "8.72"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL1093182",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "2.0",
+            "activity_units": "nM",
+            "pchembl_value": "8.70"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL1092037",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "0.7",
+            "activity_units": "nM",
+            "pchembl_value": "9.15"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL1092038",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "1.7",
+            "activity_units": "nM",
+            "pchembl_value": "8.77"
+          }
+        ]
+      },
+      "uniprot": {
+        "uniprot_id": "P42345",
+        "protein_name": "Serine/threonine-protein kinase mTOR",
+        "gene_names": [
+          "MTOR"
+        ],
+        "length": 2549,
+        "molecular_weight": 288892,
+        "function": "Serine/threonine protein kinase which is a central regulator of cellular metabolism, growth and survival in response to hormones, growth factors, nutrients, energy and stress signals (PubMed:12087098, PubMed:12150925, PubMed:12150926, PubMed:12231510, PubMed:12718876, PubMed:14651849, PubMed:1526886",
+        "subcellular_location": [
+          "Lysosome membrane",
+          "Endoplasmic reticulum membrane",
+          "Golgi apparatus membrane",
+          "Cell membrane",
+          "Mitochondrion outer membrane",
+          "Cytoplasm",
+          "Nucleus",
+          "Nucleus, PML body",
+          "Microsome membrane",
+          "Cytoplasmic vesicle, phagosome"
+        ],
+        "has_structure": true,
+        "pdb_ids": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "druggability_score": 78.0
+    },
+    {
+      "symbol": "TERT",
+      "name": "Telomerase reverse transcriptase",
+      "pathway": "telomere",
+      "uniprot_id": "O14746",
+      "known_drugs": [
+        "imetalostat",
+        "GRN163L"
+      ],
+      "open_targets": null,
+      "chembl": {
+        "chembl_target_id": "CHEMBL2916",
+        "n_compounds": 10,
+        "compounds": [
+          {
+            "molecule_chembl_id": "CHEMBL314057",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "7300.0",
+            "activity_units": "nM",
+            "pchembl_value": "5.14"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL266842",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "100000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL314847",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "100000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL86984",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "9500.0",
+            "activity_units": "nM",
+            "pchembl_value": "5.02"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL87554",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "100000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL421541",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "100000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL313345",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "100000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL262163",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "45200.0",
+            "activity_units": "nM",
+            "pchembl_value": "4.34"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL407131",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "100000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL315431",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "100000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          }
+        ]
+      },
+      "uniprot": {
+        "uniprot_id": "O14746",
+        "protein_name": "Telomerase reverse transcriptase",
+        "gene_names": [
+          "TERT"
+        ],
+        "length": 1132,
+        "molecular_weight": 126997,
+        "function": "Telomerase is a ribonucleoprotein enzyme essential for the replication of chromosome termini in most eukaryotes. Active in progenitor and cancer cells. Inactive, or very low activity, in normal somatic cells. Catalytic component of the teleromerase holoenzyme complex whose main activity is the elong",
+        "subcellular_location": [
+          "Nucleus, nucleolus",
+          "Nucleus, nucleoplasm",
+          "Nucleus",
+          "Chromosome, telomere",
+          "Cytoplasm",
+          "Nucleus, PML body"
+        ],
+        "has_structure": true,
+        "pdb_ids": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "druggability_score": 74.0
+    },
+    {
+      "symbol": "AKT1",
+      "name": "RAC-alpha serine/threonine-protein kinase",
+      "pathway": "metabolic",
+      "uniprot_id": "P31749",
+      "known_drugs": [
+        "MK-2206",
+        "ipatasertib"
+      ],
+      "open_targets": null,
+      "chembl": {
+        "chembl_target_id": "CHEMBL1255161",
+        "n_compounds": 10,
+        "compounds": [
+          {
+            "molecule_chembl_id": "CHEMBL592445",
+            "molecule_name": "GEDATOLISIB",
+            "activity_type": "Activity",
+            "activity_value": null,
+            "activity_units": null,
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL1258330",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "1500.0",
+            "activity_units": "nM",
+            "pchembl_value": "5.82"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL1257282",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "160.0",
+            "activity_units": "nM",
+            "pchembl_value": "6.80"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL1257283",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "4200.0",
+            "activity_units": "nM",
+            "pchembl_value": "5.38"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL3934395",
+            "molecule_name": null,
+            "activity_type": "Activity",
+            "activity_value": null,
+            "activity_units": null,
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL4537984",
+            "molecule_name": null,
+            "activity_type": "Inhibition",
+            "activity_value": null,
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL4297188",
+            "molecule_name": "MIRANSERTIB",
+            "activity_type": "Inhibition",
+            "activity_value": null,
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL5218460",
+            "molecule_name": null,
+            "activity_type": "Inhibition",
+            "activity_value": null,
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL5220406",
+            "molecule_name": null,
+            "activity_type": "Inhibition",
+            "activity_value": null,
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL5219894",
+            "molecule_name": null,
+            "activity_type": "Inhibition",
+            "activity_value": null,
+            "activity_units": "%",
+            "pchembl_value": null
+          }
+        ]
+      },
+      "uniprot": {
+        "uniprot_id": "P31749",
+        "protein_name": "RAC-alpha serine/threonine-protein kinase",
+        "gene_names": [
+          "AKT1"
+        ],
+        "length": 480,
+        "molecular_weight": 55686,
+        "function": "AKT1 is one of 3 closely related serine/threonine-protein kinases (AKT1, AKT2 and AKT3) called the AKT kinase, and which regulate many processes including metabolism, proliferation, cell survival, growth and angiogenesis (PubMed:11882383, PubMed:15526160, PubMed:15861136, PubMed:21432781, PubMed:216",
+        "subcellular_location": [
+          "Cytoplasm",
+          "Nucleus",
+          "Cell membrane",
+          "Mitochondrion intermembrane space"
+        ],
+        "has_structure": true,
+        "pdb_ids": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "druggability_score": 71.0
+    },
+    {
+      "symbol": "BCL2",
+      "name": "B-cell lymphoma 2",
+      "pathway": "apoptosis",
+      "uniprot_id": "P10415",
+      "known_drugs": [
+        "venetoclax",
+        "navitoclax",
+        "ABT-737"
+      ],
+      "open_targets": null,
+      "chembl": {
+        "chembl_target_id": "CHEMBL4860",
+        "n_compounds": 10,
+        "compounds": [
+          {
+            "molecule_chembl_id": "CHEMBL337153",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "14000.0",
+            "activity_units": "nM",
+            "pchembl_value": "4.85"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL137528",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": null,
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL340270",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "11700.0",
+            "activity_units": "nM",
+            "pchembl_value": "4.93"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL137543",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": null,
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL337147",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": null,
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL443221",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "1600.0",
+            "activity_units": "nM",
+            "pchembl_value": "5.80"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL343734",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": null,
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL136866",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": null,
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL137246",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": null,
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL135934",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "7700.0",
+            "activity_units": "nM",
+            "pchembl_value": "5.11"
+          }
+        ]
+      },
+      "uniprot": {
+        "uniprot_id": "P10415",
+        "protein_name": "Apoptosis regulator Bcl-2",
+        "gene_names": [
+          "BCL2"
+        ],
+        "length": 239,
+        "molecular_weight": 26266,
+        "function": "Suppresses apoptosis in a variety of cell systems including factor-dependent lymphohematopoietic and neural cells (PubMed:1508712, PubMed:8183370). Regulates cell death by controlling the mitochondrial membrane permeability (PubMed:11368354). Appears to function in a feedback loop system with caspas",
+        "subcellular_location": [
+          "Mitochondrion outer membrane",
+          "Nucleus membrane",
+          "Endoplasmic reticulum membrane",
+          "Cytoplasm"
+        ],
+        "has_structure": true,
+        "pdb_ids": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "druggability_score": 70.0
+    },
+    {
+      "symbol": "TP53",
+      "name": "Tumor protein p53",
+      "pathway": "p53",
+      "uniprot_id": "P04637",
+      "known_drugs": [
+        "nutlin-3",
+        "PRIMA-1"
+      ],
+      "open_targets": null,
+      "chembl": {
+        "chembl_target_id": "CHEMBL2424509",
+        "n_compounds": 10,
+        "compounds": [
+          {
+            "molecule_chembl_id": "CHEMBL2424677",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "10000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL2426376",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "3500.0",
+            "activity_units": "nM",
+            "pchembl_value": "5.46"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL2426375",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "10000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL2426374",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "10000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL2426373",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "10000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL2426368",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "10000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL2426367",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "10000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL2426366",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "10000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL2426365",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "8700.0",
+            "activity_units": "nM",
+            "pchembl_value": "5.06"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL2426364",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "10000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          }
+        ]
+      },
+      "uniprot": {
+        "uniprot_id": "P04637",
+        "protein_name": "Cellular tumor antigen p53",
+        "gene_names": [
+          "TP53"
+        ],
+        "length": 393,
+        "molecular_weight": 43653,
+        "function": "Multifunctional transcription factor that induces cell cycle arrest, DNA repair or apoptosis upon binding to its target DNA sequence (PubMed:11025664, PubMed:12524540, PubMed:12810724, PubMed:15186775, PubMed:15340061, PubMed:17317671, PubMed:17349958, PubMed:19556538, PubMed:20673990, PubMed:209594",
+        "subcellular_location": [
+          "Cytoplasm",
+          "Nucleus",
+          "Nucleus, PML body",
+          "Endoplasmic reticulum",
+          "Mitochondrion matrix",
+          "Cytoplasm, cytoskeleton, microtubule organizing center, centrosome",
+          "Nucleus",
+          "Cytoplasm",
+          "Nucleus",
+          "Cytoplasm",
+          "Nucleus",
+          "Cytoplasm",
+          "Nucleus",
+          "Cytoplasm",
+          "Nucleus",
+          "Cytoplasm",
+          "Nucleus",
+          "Cytoplasm",
+          "Cytoplasm"
+        ],
+        "has_structure": true,
+        "pdb_ids": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "druggability_score": 69.0
+    },
+    {
+      "symbol": "NFKB1",
+      "name": "NF-kappa-B p105 subunit",
+      "pathway": "inflammation",
+      "uniprot_id": "P19838",
+      "known_drugs": [
+        " bortezomib",
+        "evacetrapib"
+      ],
+      "open_targets": null,
+      "chembl": {
+        "chembl_target_id": "CHEMBL3251",
+        "n_compounds": 10,
+        "compounds": [
+          {
+            "molecule_chembl_id": "CHEMBL134522",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "10000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL134876",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "10000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL423153",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "620.0",
+            "activity_units": "nM",
+            "pchembl_value": "6.21"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL336546",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "50.0",
+            "activity_units": "nM",
+            "pchembl_value": "7.30"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL335080",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "10000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL133159",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "10000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL134776",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "10000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL337695",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "4600.0",
+            "activity_units": "nM",
+            "pchembl_value": "5.34"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL132257",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "10000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL134863",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "10000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          }
+        ]
+      },
+      "uniprot": {
+        "uniprot_id": "P19838",
+        "protein_name": "Nuclear factor NF-kappa-B p105 subunit",
+        "gene_names": [
+          "NFKB1"
+        ],
+        "length": 968,
+        "molecular_weight": 105356,
+        "function": "Constitutes the active form, which associates with RELA/p65 to form the NF-kappa-B p65-p50 complex to form a transcription factor (PubMed:1740106, PubMed:7830764). Together with RELA/p65, binds to the kappa-B consensus sequence 5'-GGRNNYYCC-3', located in the enhancer region of genes involved in imm",
+        "subcellular_location": [
+          "Cytoplasm",
+          "Nucleus",
+          "Cytoplasm"
+        ],
+        "has_structure": true,
+        "pdb_ids": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "druggability_score": 69.0
+    },
+    {
+      "symbol": "MAPK1",
+      "name": "MAPK/ERK1",
+      "pathway": "ERK",
+      "uniprot_id": "P28482",
+      "known_drugs": [
+        " trametinib",
+        "selumetinib"
+      ],
+      "open_targets": null,
+      "chembl": {
+        "chembl_target_id": "CHEMBL4040",
+        "n_compounds": 10,
+        "compounds": [
+          {
+            "molecule_chembl_id": "CHEMBL316065",
+            "molecule_name": null,
+            "activity_type": "Activity",
+            "activity_value": "98.0",
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL93281",
+            "molecule_name": null,
+            "activity_type": "Activity",
+            "activity_value": "108.0",
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL92082",
+            "molecule_name": null,
+            "activity_type": "Activity",
+            "activity_value": "80.0",
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL111620",
+            "molecule_name": null,
+            "activity_type": "Activity",
+            "activity_value": "91.0",
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL109944",
+            "molecule_name": null,
+            "activity_type": "Activity",
+            "activity_value": "92.0",
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL109981",
+            "molecule_name": null,
+            "activity_type": "Activity",
+            "activity_value": "92.0",
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL298445",
+            "molecule_name": null,
+            "activity_type": "Ki",
+            "activity_value": "1000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL113851",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": null,
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL54044",
+            "molecule_name": null,
+            "activity_type": "NT",
+            "activity_value": null,
+            "activity_units": null,
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL263536",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": null,
+            "activity_units": "nM",
+            "pchembl_value": null
+          }
+        ]
+      },
+      "uniprot": {
+        "uniprot_id": "P28482",
+        "protein_name": "Mitogen-activated protein kinase 1",
+        "gene_names": [
+          "MAPK1"
+        ],
+        "length": 360,
+        "molecular_weight": 41390,
+        "function": "Acts as a transcriptional repressor. Binds to a [GC]AAA[GC] consensus sequence. Repress the expression of interferon gamma-induced genes. Seems to bind to the promoter of CCL5, DMP1, IFIH1, IFITM1, IRF7, IRF9, LAMP3, OAS1, OAS2, OAS3 and STAT1. Transcriptional activity is independent of kinase activ",
+        "subcellular_location": [
+          "Cytoplasm, cytoskeleton, spindle",
+          "Nucleus",
+          "Cytoplasm, cytoskeleton, microtubule organizing center, centrosome",
+          "Cytoplasm",
+          "Membrane, caveola",
+          "Cell junction, focal adhesion"
+        ],
+        "has_structure": true,
+        "pdb_ids": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "druggability_score": 67.0
+    },
+    {
+      "symbol": "MAPK14",
+      "name": "MAPK p38 alpha",
+      "pathway": "ERK",
+      "uniprot_id": "Q16539",
+      "known_drugs": [
+        "losmapimod",
+        "ralimetinib"
+      ],
+      "open_targets": null,
+      "chembl": {
+        "chembl_target_id": "CHEMBL260",
+        "n_compounds": 10,
+        "compounds": [
+          {
+            "molecule_chembl_id": "CHEMBL10",
+            "molecule_name": "SB-203580",
+            "activity_type": "IC50",
+            "activity_value": "290.0",
+            "activity_units": "nM",
+            "pchembl_value": "6.54"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL143370",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "2100.0",
+            "activity_units": "nM",
+            "pchembl_value": "5.68"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL111456",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "4000.0",
+            "activity_units": "nM",
+            "pchembl_value": "5.40"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL143007",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "5700.0",
+            "activity_units": "nM",
+            "pchembl_value": "5.24"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL359380",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "750.0",
+            "activity_units": "nM",
+            "pchembl_value": "6.12"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL142891",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "3800.0",
+            "activity_units": "nM",
+            "pchembl_value": "5.42"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL356983",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "3800.0",
+            "activity_units": "nM",
+            "pchembl_value": "5.42"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL358042",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "1400.0",
+            "activity_units": "nM",
+            "pchembl_value": "5.85"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL87858",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "690.0",
+            "activity_units": "nM",
+            "pchembl_value": "6.16"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL113419",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "630.0",
+            "activity_units": "nM",
+            "pchembl_value": "6.20"
+          }
+        ]
+      },
+      "uniprot": {
+        "uniprot_id": "Q16539",
+        "protein_name": "Mitogen-activated protein kinase 14",
+        "gene_names": [
+          "MAPK14"
+        ],
+        "length": 360,
+        "molecular_weight": 41293,
+        "function": "(Microbial infection) Activated by phosphorylation by M.tuberculosis EsxA in T-cells leading to inhibition of IFN-gamma production; phosphorylation is apparent within 15 minutes and is inhibited by kinase-specific inhibitors SB203580 and siRNA (PubMed:21586573)",
+        "subcellular_location": [
+          "Cytoplasm",
+          "Nucleus"
+        ],
+        "has_structure": true,
+        "pdb_ids": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "druggability_score": 67.0
+    },
+    {
+      "symbol": "SIRT1",
+      "name": "NAD-dependent deacetylase sirtuin-1",
+      "pathway": "SIRT",
+      "uniprot_id": "Q96EB6",
+      "known_drugs": [
+        "resveratrol",
+        "SRT1720",
+        "SRT2104"
+      ],
+      "open_targets": null,
+      "chembl": {
+        "chembl_target_id": "CHEMBL4506",
+        "n_compounds": 4,
+        "compounds": [
+          {
+            "molecule_chembl_id": "CHEMBL420311",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "98.0",
+            "activity_units": "nM",
+            "pchembl_value": "7.01"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL115600",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "205.0",
+            "activity_units": "nM",
+            "pchembl_value": "6.69"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL112265",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "1470.0",
+            "activity_units": "nM",
+            "pchembl_value": "5.83"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL446446",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "124.0",
+            "activity_units": "nM",
+            "pchembl_value": "6.91"
+          }
+        ]
+      },
+      "uniprot": {
+        "uniprot_id": "Q96EB6",
+        "protein_name": "NAD-dependent protein deacetylase sirtuin-1",
+        "gene_names": [
+          "SIRT1"
+        ],
+        "length": 747,
+        "molecular_weight": 81681,
+        "function": "(Microbial infection) In case of HIV-1 infection, interacts with and deacetylates the viral Tat protein. The viral Tat protein inhibits SIRT1 deacetylation activity toward RELA/NF-kappa-B p65, thereby potentiates its transcriptional activity and SIRT1 is proposed to contribute to T-cell hyperactivat",
+        "subcellular_location": [
+          "Nucleus, PML body",
+          "Cytoplasm",
+          "Nucleus",
+          "Nucleus, nucleoplasm",
+          "Cytoplasm",
+          "Mitochondrion"
+        ],
+        "has_structure": true,
+        "pdb_ids": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "druggability_score": 65.0
+    },
+    {
+      "symbol": "IL6",
+      "name": "Interleukin-6",
+      "pathway": "inflammation",
+      "uniprot_id": "P05231",
+      "known_drugs": [
+        "tocilizumab",
+        "siltuximab"
+      ],
+      "open_targets": null,
+      "chembl": {
+        "chembl_target_id": "CHEMBL1795129",
+        "n_compounds": 10,
+        "compounds": [
+          {
+            "molecule_chembl_id": "CHEMBL1807053",
+            "molecule_name": null,
+            "activity_type": "Inhibition",
+            "activity_value": "16.0",
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL3137316",
+            "molecule_name": "FOSDAGROCORAT",
+            "activity_type": "IC50",
+            "activity_value": "60.0",
+            "activity_units": "nM",
+            "pchembl_value": "7.22"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL3647441",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "1.1",
+            "activity_units": "nM",
+            "pchembl_value": "8.96"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL3647446",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "4.3",
+            "activity_units": "nM",
+            "pchembl_value": "8.37"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL3647440",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "4.0",
+            "activity_units": "nM",
+            "pchembl_value": "8.40"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL3647439",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "36.4",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL3647448",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "291.0",
+            "activity_units": "nM",
+            "pchembl_value": "6.54"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL3647447",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "2.8",
+            "activity_units": "nM",
+            "pchembl_value": "8.55"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL3647443",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "1.1",
+            "activity_units": "nM",
+            "pchembl_value": "8.96"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL131",
+            "molecule_name": "PREDNISOLONE",
+            "activity_type": "IC50",
+            "activity_value": "4.2",
+            "activity_units": "nM",
+            "pchembl_value": "8.38"
+          }
+        ]
+      },
+      "uniprot": {
+        "uniprot_id": "P05231",
+        "protein_name": "Interleukin-6",
+        "gene_names": [
+          "IL6"
+        ],
+        "length": 212,
+        "molecular_weight": 23718,
+        "function": "Acts as an essential factor in bone homeostasis and on vessels directly or indirectly by induction of VEGF, resulting in increased angiogenesis activity and vascular permeability (PubMed:12794819, PubMed:17075861). Induces, through 'trans-signaling' and synergistically with IL1B and TNF, the product",
+        "subcellular_location": [
+          "Secreted"
+        ],
+        "has_structure": true,
+        "pdb_ids": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "druggability_score": 64.0
+    },
+    {
+      "symbol": "ULK1",
+      "name": "Serine/threonine-protein kinase ULK1",
+      "pathway": "autophagy",
+      "uniprot_id": "O75385",
+      "known_drugs": [
+        "SBI-0206965"
+      ],
+      "open_targets": null,
+      "chembl": {
+        "chembl_target_id": "CHEMBL6006",
+        "n_compounds": 10,
+        "compounds": [
+          {
+            "molecule_chembl_id": "CHEMBL521179",
+            "molecule_name": "SR-3677",
+            "activity_type": "Inhibition",
+            "activity_value": "10.0",
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL457871",
+            "molecule_name": null,
+            "activity_type": "Activity",
+            "activity_value": "26.0",
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL3215582",
+            "molecule_name": null,
+            "activity_type": "Activity",
+            "activity_value": "82.0",
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL1165499",
+            "molecule_name": null,
+            "activity_type": "Inhibition",
+            "activity_value": "50.0",
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL1164180",
+            "molecule_name": null,
+            "activity_type": "Inhibition",
+            "activity_value": "50.0",
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL1164181",
+            "molecule_name": null,
+            "activity_type": "Inhibition",
+            "activity_value": "50.0",
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL1164265",
+            "molecule_name": null,
+            "activity_type": "Inhibition",
+            "activity_value": "50.0",
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL1163566",
+            "molecule_name": null,
+            "activity_type": "Inhibition",
+            "activity_value": "50.0",
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL1163565",
+            "molecule_name": null,
+            "activity_type": "Inhibition",
+            "activity_value": "50.0",
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL1170139",
+            "molecule_name": null,
+            "activity_type": "Inhibition",
+            "activity_value": "38.0",
+            "activity_units": "%",
+            "pchembl_value": null
+          }
+        ]
+      },
+      "uniprot": {
+        "uniprot_id": "O75385",
+        "protein_name": "Serine/threonine-protein kinase ULK1",
+        "gene_names": [
+          "ULK1"
+        ],
+        "length": 1050,
+        "molecular_weight": 112631,
+        "function": "Serine/threonine-protein kinase involved in autophagy in response to starvation (PubMed:18936157, PubMed:21460634, PubMed:21795849, PubMed:23524951, PubMed:25040165, PubMed:29487085, PubMed:31123703). Acts upstream of phosphatidylinositol 3-kinase PIK3C3 to regulate the formation of autophagophores,",
+        "subcellular_location": [
+          "Cytoplasm, cytosol",
+          "Preautophagosomal structure"
+        ],
+        "has_structure": true,
+        "pdb_ids": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "druggability_score": 64.0
+    },
+    {
+      "symbol": "PIK3CA",
+      "name": "PI3K catalytic alpha",
+      "pathway": "metabolic",
+      "uniprot_id": "P42336",
+      "known_drugs": [
+        "alpelisib",
+        "idelalisib"
+      ],
+      "open_targets": null,
+      "chembl": {
+        "chembl_target_id": "CHEMBL4005",
+        "n_compounds": 7,
+        "compounds": [
+          {
+            "molecule_chembl_id": "CHEMBL435507",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "2400.0",
+            "activity_units": "nM",
+            "pchembl_value": "5.62"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL428496",
+            "molecule_name": "WORTMANNIN",
+            "activity_type": "Ki",
+            "activity_value": "120.0",
+            "activity_units": "nM",
+            "pchembl_value": "6.92"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL98350",
+            "molecule_name": "LY-294002",
+            "activity_type": "Ki",
+            "activity_value": "6000.0",
+            "activity_units": "nM",
+            "pchembl_value": "5.22"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL104468",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "13000.0",
+            "activity_units": "nM",
+            "pchembl_value": "4.89"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL179242",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "100000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL176064",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "100000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL175944",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "100000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          }
+        ]
+      },
+      "uniprot": {
+        "uniprot_id": "P42336",
+        "protein_name": "Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit alpha isoform",
+        "gene_names": [
+          "PIK3CA"
+        ],
+        "length": 1068,
+        "molecular_weight": 124284,
+        "function": "Phosphoinositide-3-kinase (PI3K) phosphorylates phosphatidylinositol (PI) and its phosphorylated derivatives at position 3 of the inositol ring to produce 3-phosphoinositides (PubMed:15135396, PubMed:23936502, PubMed:28676499). Uses ATP and PtdIns(4,5)P2 (phosphatidylinositol 4,5-bisphosphate) to ge",
+        "subcellular_location": [],
+        "has_structure": true,
+        "pdb_ids": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "druggability_score": 63.5
+    },
+    {
+      "symbol": "SIRT3",
+      "name": "NAD-dependent deacetylase sirtuin-3",
+      "pathway": "SIRT",
+      "uniprot_id": "Q9NTG7",
+      "known_drugs": [],
+      "open_targets": null,
+      "chembl": {
+        "chembl_target_id": "CHEMBL4461",
+        "n_compounds": 10,
+        "compounds": [
+          {
+            "molecule_chembl_id": "CHEMBL420311",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "48700.0",
+            "activity_units": "nM",
+            "pchembl_value": "4.31"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL115600",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "100000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL112265",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "100000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL446446",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "100000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL226115",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "50000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL226027",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "50000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL226026",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "5000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL225971",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "50000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL225914",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "50000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL225797",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "50000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          }
+        ]
+      },
+      "uniprot": {
+        "uniprot_id": "Q9NTG7",
+        "protein_name": "NAD-dependent protein deacetylase sirtuin-3, mitochondrial",
+        "gene_names": [
+          "SIRT3"
+        ],
+        "length": 399,
+        "molecular_weight": 43573,
+        "function": "NAD-dependent protein deacetylase (PubMed:12186850, PubMed:12374852, PubMed:16788062, PubMed:18680753, PubMed:18794531, PubMed:19535340, PubMed:23283301, PubMed:24121500, PubMed:24252090). Activates or deactivates mitochondrial target proteins by deacetylating key lysine residues (PubMed:12186850, P",
+        "subcellular_location": [
+          "Mitochondrion matrix"
+        ],
+        "has_structure": true,
+        "pdb_ids": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "druggability_score": 60.0
+    },
+    {
+      "symbol": "TNF",
+      "name": "Tumor necrosis factor",
+      "pathway": "inflammation",
+      "uniprot_id": "P01375",
+      "known_drugs": [
+        "infliximab",
+        "adalimumab",
+        "etanercept"
+      ],
+      "open_targets": null,
+      "chembl": {
+        "chembl_target_id": "CHEMBL3588728",
+        "n_compounds": 6,
+        "compounds": [
+          {
+            "molecule_chembl_id": "CHEMBL3590511",
+            "molecule_name": null,
+            "activity_type": "Inhibition",
+            "activity_value": null,
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL3590514",
+            "molecule_name": null,
+            "activity_type": "Activity",
+            "activity_value": null,
+            "activity_units": null,
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL3590512",
+            "molecule_name": null,
+            "activity_type": "Kd",
+            "activity_value": "1700000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL3590513",
+            "molecule_name": null,
+            "activity_type": "Kd",
+            "activity_value": "990000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL4458612",
+            "molecule_name": null,
+            "activity_type": "Inhibition",
+            "activity_value": null,
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL4077053",
+            "molecule_name": null,
+            "activity_type": "Inhibition",
+            "activity_value": null,
+            "activity_units": "%",
+            "pchembl_value": null
+          }
+        ]
+      },
+      "uniprot": {
+        "uniprot_id": "P01375",
+        "protein_name": "Tumor necrosis factor",
+        "gene_names": [
+          "TNF"
+        ],
+        "length": 233,
+        "molecular_weight": 25644,
+        "function": "The TNF intracellular domain (ICD) form induces IL12 production in dendritic cells",
+        "subcellular_location": [
+          "Cell membrane",
+          "Membrane",
+          "Secreted",
+          "Secreted",
+          "Secreted"
+        ],
+        "has_structure": true,
+        "pdb_ids": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "druggability_score": 60.0
+    },
+    {
+      "symbol": "PRKAA2",
+      "name": "AMPK alpha 2 subunit",
+      "pathway": "metabolic",
+      "uniprot_id": "P54646",
+      "known_drugs": [],
+      "open_targets": null,
+      "chembl": {
+        "chembl_target_id": "CHEMBL2116",
+        "n_compounds": 10,
+        "compounds": [
+          {
+            "molecule_chembl_id": "CHEMBL521179",
+            "molecule_name": "SR-3677",
+            "activity_type": "Inhibition",
+            "activity_value": "10.0",
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL514582",
+            "molecule_name": null,
+            "activity_type": "Activity",
+            "activity_value": null,
+            "activity_units": null,
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL233000",
+            "molecule_name": null,
+            "activity_type": "Activity",
+            "activity_value": null,
+            "activity_units": null,
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL86755",
+            "molecule_name": null,
+            "activity_type": "Activity",
+            "activity_value": "25.75",
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL516312",
+            "molecule_name": null,
+            "activity_type": "Activity",
+            "activity_value": null,
+            "activity_units": null,
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL257167",
+            "molecule_name": null,
+            "activity_type": "Activity",
+            "activity_value": "25.4",
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL514409",
+            "molecule_name": "HESPERADIN",
+            "activity_type": "Activity",
+            "activity_value": null,
+            "activity_units": null,
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL572878",
+            "molecule_name": "TOZASERTIB",
+            "activity_type": "Activity",
+            "activity_value": "4.0",
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL507249",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "30000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL526901",
+            "molecule_name": null,
+            "activity_type": "Activity",
+            "activity_value": null,
+            "activity_units": null,
+            "pchembl_value": null
+          }
+        ]
+      },
+      "uniprot": {
+        "uniprot_id": "P54646",
+        "protein_name": "5'-AMP-activated protein kinase catalytic subunit alpha-2",
+        "gene_names": [
+          "PRKAA2"
+        ],
+        "length": 552,
+        "molecular_weight": 62320,
+        "function": "Catalytic subunit of AMP-activated protein kinase (AMPK), an energy sensor protein kinase that plays a key role in regulating cellular energy metabolism (PubMed:17307971, PubMed:17712357). In response to reduction of intracellular ATP levels, AMPK activates energy-producing pathways and inhibits ene",
+        "subcellular_location": [
+          "Cytoplasm",
+          "Nucleus",
+          "Late endosome"
+        ],
+        "has_structure": true,
+        "pdb_ids": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "druggability_score": 57.0
+    },
+    {
+      "symbol": "CTNNB1",
+      "name": "Beta-catenin",
+      "pathway": "Wnt",
+      "uniprot_id": "P35222",
+      "known_drugs": [],
+      "open_targets": null,
+      "chembl": {
+        "chembl_target_id": "CHEMBL3885541",
+        "n_compounds": 10,
+        "compounds": [
+          {
+            "molecule_chembl_id": "CHEMBL1080283",
+            "molecule_name": "CERCOSPORIN",
+            "activity_type": "IC50",
+            "activity_value": "8700.0",
+            "activity_units": "nM",
+            "pchembl_value": "5.06"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL2397075",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "4100.0",
+            "activity_units": "nM",
+            "pchembl_value": "5.39"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL261214",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "3200.0",
+            "activity_units": "nM",
+            "pchembl_value": "5.50"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL179197",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "2400.0",
+            "activity_units": "nM",
+            "pchembl_value": "5.62"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL578512",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "800.0",
+            "activity_units": "nM",
+            "pchembl_value": "6.10"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL3780110",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "640.0",
+            "activity_units": "nM",
+            "pchembl_value": "6.19"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL254381",
+            "molecule_name": null,
+            "activity_type": "Kd",
+            "activity_value": "450.0",
+            "activity_units": "nM",
+            "pchembl_value": "6.35"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL2323033",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "10000.0",
+            "activity_units": "nM",
+            "pchembl_value": "5.00"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL3890384",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "10000.0",
+            "activity_units": "nM",
+            "pchembl_value": "5.00"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL5192638",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "10000.0",
+            "activity_units": "nM",
+            "pchembl_value": "5.00"
+          }
+        ]
+      },
+      "uniprot": {
+        "uniprot_id": "P35222",
+        "protein_name": "Catenin beta-1",
+        "gene_names": [
+          "CTNNB1"
+        ],
+        "length": 781,
+        "molecular_weight": 85497,
+        "function": "Key downstream component of the canonical Wnt signaling pathway (PubMed:17524503, PubMed:18077326, PubMed:18086858, PubMed:18957423, PubMed:21262353, PubMed:22155184, PubMed:22647378, PubMed:22699938). In the absence of Wnt, forms a complex with AXIN1, AXIN2, APC, CSNK1A1 and GSK3B that promotes pho",
+        "subcellular_location": [
+          "Cytoplasm",
+          "Nucleus",
+          "Cytoplasm, cytoskeleton",
+          "Cell junction, adherens junction",
+          "Cell junction",
+          "Cell membrane",
+          "Cytoplasm, cytoskeleton, microtubule organizing center, centrosome",
+          "Cytoplasm, cytoskeleton, spindle pole",
+          "Synapse",
+          "Cytoplasm, cytoskeleton, cilium basal body"
+        ],
+        "has_structure": true,
+        "pdb_ids": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "druggability_score": 55.0
+    },
+    {
+      "symbol": "GSK3B",
+      "name": "Glycogen synthase kinase 3 beta",
+      "pathway": "Wnt",
+      "uniprot_id": "P49841",
+      "known_drugs": [
+        "lithium",
+        "tideglusib",
+        "CHIR99021"
+      ],
+      "open_targets": null,
+      "chembl": {
+        "chembl_target_id": "CHEMBL6067425",
+        "n_compounds": 2,
+        "compounds": [
+          {
+            "molecule_chembl_id": "CHEMBL5653589",
+            "molecule_name": null,
+            "activity_type": "Kd",
+            "activity_value": "1515.36",
+            "activity_units": "nM",
+            "pchembl_value": "5.82"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL3752910",
+            "molecule_name": null,
+            "activity_type": "Kd",
+            "activity_value": "24.35",
+            "activity_units": "nM",
+            "pchembl_value": "7.61"
+          }
+        ]
+      },
+      "uniprot": {
+        "uniprot_id": "P49841",
+        "protein_name": "Glycogen synthase kinase-3 beta",
+        "gene_names": [
+          "GSK3B"
+        ],
+        "length": 420,
+        "molecular_weight": 46744,
+        "function": "Constitutively active protein kinase that acts as a negative regulator in the hormonal control of glucose homeostasis, Wnt signaling and regulation of transcription factors and microtubules, by phosphorylating and inactivating glycogen synthase (GYS1 or GYS2), EIF2B, CTNNB1/beta-catenin, APC, AXIN1,",
+        "subcellular_location": [
+          "Cytoplasm",
+          "Nucleus",
+          "Cell membrane"
+        ],
+        "has_structure": true,
+        "pdb_ids": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "druggability_score": 55.0
+    },
+    {
+      "symbol": "TP53",
+      "name": "Tumor protein p53 (cell cycle)",
+      "pathway": "cell cycle",
+      "uniprot_id": "P04637",
+      "known_drugs": [],
+      "open_targets": null,
+      "chembl": {
+        "chembl_target_id": "CHEMBL2424509",
+        "n_compounds": 10,
+        "compounds": [
+          {
+            "molecule_chembl_id": "CHEMBL2424677",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "10000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL2426376",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "3500.0",
+            "activity_units": "nM",
+            "pchembl_value": "5.46"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL2426375",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "10000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL2426374",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "10000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL2426373",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "10000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL2426368",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "10000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL2426367",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "10000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL2426366",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "10000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL2426365",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "8700.0",
+            "activity_units": "nM",
+            "pchembl_value": "5.06"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL2426364",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "10000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          }
+        ]
+      },
+      "uniprot": {
+        "uniprot_id": "P04637",
+        "protein_name": "Cellular tumor antigen p53",
+        "gene_names": [
+          "TP53"
+        ],
+        "length": 393,
+        "molecular_weight": 43653,
+        "function": "Multifunctional transcription factor that induces cell cycle arrest, DNA repair or apoptosis upon binding to its target DNA sequence (PubMed:11025664, PubMed:12524540, PubMed:12810724, PubMed:15186775, PubMed:15340061, PubMed:17317671, PubMed:17349958, PubMed:19556538, PubMed:20673990, PubMed:209594",
+        "subcellular_location": [
+          "Cytoplasm",
+          "Nucleus",
+          "Nucleus, PML body",
+          "Endoplasmic reticulum",
+          "Mitochondrion matrix",
+          "Cytoplasm, cytoskeleton, microtubule organizing center, centrosome",
+          "Nucleus",
+          "Cytoplasm",
+          "Nucleus",
+          "Cytoplasm",
+          "Nucleus",
+          "Cytoplasm",
+          "Nucleus",
+          "Cytoplasm",
+          "Nucleus",
+          "Cytoplasm",
+          "Nucleus",
+          "Cytoplasm",
+          "Cytoplasm"
+        ],
+        "has_structure": true,
+        "pdb_ids": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "druggability_score": 55.0
+    },
+    {
+      "symbol": "BECN1",
+      "name": "Beclin-1",
+      "pathway": "autophagy",
+      "uniprot_id": "Q14457",
+      "known_drugs": [],
+      "open_targets": null,
+      "chembl": {
+        "chembl_target_id": "CHEMBL4296010",
+        "n_compounds": 9,
+        "compounds": [
+          {
+            "molecule_chembl_id": "CHEMBL4129274",
+            "molecule_name": null,
+            "activity_type": "Activity",
+            "activity_value": null,
+            "activity_units": null,
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL5088512",
+            "molecule_name": null,
+            "activity_type": "Kd",
+            "activity_value": "3210.0",
+            "activity_units": "nM",
+            "pchembl_value": "5.49"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL5077489",
+            "molecule_name": null,
+            "activity_type": "Kd",
+            "activity_value": "860.0",
+            "activity_units": "nM",
+            "pchembl_value": "6.07"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL5069538",
+            "molecule_name": null,
+            "activity_type": "Kd",
+            "activity_value": "2030.0",
+            "activity_units": "nM",
+            "pchembl_value": "5.69"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL5089306",
+            "molecule_name": null,
+            "activity_type": "Kd",
+            "activity_value": "2840.0",
+            "activity_units": "nM",
+            "pchembl_value": "5.55"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL5091207",
+            "molecule_name": null,
+            "activity_type": "Kd",
+            "activity_value": "100.0",
+            "activity_units": "nM",
+            "pchembl_value": "7.00"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL5094467",
+            "molecule_name": null,
+            "activity_type": "Activity",
+            "activity_value": null,
+            "activity_units": null,
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL5083528",
+            "molecule_name": null,
+            "activity_type": "Kd",
+            "activity_value": "330.0",
+            "activity_units": "nM",
+            "pchembl_value": "6.48"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL5085524",
+            "molecule_name": null,
+            "activity_type": "Activity",
+            "activity_value": null,
+            "activity_units": null,
+            "pchembl_value": null
+          }
+        ]
+      },
+      "uniprot": {
+        "uniprot_id": "Q14457",
+        "protein_name": "Beclin-1",
+        "gene_names": [
+          "BECN1"
+        ],
+        "length": 450,
+        "molecular_weight": 51896,
+        "function": "(Microbial infection) Protects against infection by a neurovirulent strain of Sindbis virus",
+        "subcellular_location": [
+          "Cytoplasm",
+          "Golgi apparatus, trans-Golgi network membrane",
+          "Endosome membrane",
+          "Endoplasmic reticulum membrane",
+          "Mitochondrion membrane",
+          "Endosome",
+          "Cytoplasmic vesicle, autophagosome",
+          "Mitochondrion",
+          "Nucleus",
+          "Cytoplasm",
+          "Mitochondrion"
+        ],
+        "has_structure": true,
+        "pdb_ids": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "druggability_score": 54.5
+    },
+    {
+      "symbol": "PRKAA1",
+      "name": "AMPK alpha subunit",
+      "pathway": "metabolic",
+      "uniprot_id": "Q13131",
+      "known_drugs": [
+        "metformin",
+        "AICAR"
+      ],
+      "open_targets": null,
+      "chembl": {
+        "chembl_target_id": "CHEMBL4523617",
+        "n_compounds": 3,
+        "compounds": [
+          {
+            "molecule_chembl_id": "CHEMBL3891221",
+            "molecule_name": null,
+            "activity_type": "EC50",
+            "activity_value": "40000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL4082745",
+            "molecule_name": null,
+            "activity_type": "EC50",
+            "activity_value": "40.0",
+            "activity_units": "nM",
+            "pchembl_value": "7.40"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL4167177",
+            "molecule_name": null,
+            "activity_type": "EC50",
+            "activity_value": "7.5",
+            "activity_units": "nM",
+            "pchembl_value": "8.12"
+          }
+        ]
+      },
+      "uniprot": {
+        "uniprot_id": "Q13131",
+        "protein_name": "5'-AMP-activated protein kinase catalytic subunit alpha-1",
+        "gene_names": [
+          "PRKAA1"
+        ],
+        "length": 559,
+        "molecular_weight": 64009,
+        "function": "Catalytic subunit of AMP-activated protein kinase (AMPK), an energy sensor protein kinase that plays a key role in regulating cellular energy metabolism (PubMed:17307971, PubMed:17712357, PubMed:24563466, PubMed:31492851, PubMed:37821951, PubMed:40233740). In response to reduction of intracellular A",
+        "subcellular_location": [
+          "Cytoplasm",
+          "Nucleus",
+          "Late endosome"
+        ],
+        "has_structure": true,
+        "pdb_ids": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "druggability_score": 53.5
+    },
+    {
+      "symbol": "PPARGC1A",
+      "name": "PPAR-gamma coactivator 1-alpha (PGC-1a)",
+      "pathway": "mitochondrial",
+      "uniprot_id": "Q9UBK2",
+      "known_drugs": [],
+      "open_targets": null,
+      "chembl": {
+        "chembl_target_id": "CHEMBL6116",
+        "n_compounds": 8,
+        "compounds": [
+          {
+            "molecule_chembl_id": "CHEMBL573718",
+            "molecule_name": null,
+            "activity_type": "Activity",
+            "activity_value": null,
+            "activity_units": null,
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL4127260",
+            "molecule_name": null,
+            "activity_type": "Activity",
+            "activity_value": "107.18",
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL4125877",
+            "molecule_name": null,
+            "activity_type": "Activity",
+            "activity_value": "128.84",
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL4126015",
+            "molecule_name": null,
+            "activity_type": "Activity",
+            "activity_value": "133.79",
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL4129334",
+            "molecule_name": null,
+            "activity_type": "Activity",
+            "activity_value": "97.77",
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL4129463",
+            "molecule_name": null,
+            "activity_type": "Activity",
+            "activity_value": "105.03",
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL4128085",
+            "molecule_name": null,
+            "activity_type": "Activity",
+            "activity_value": "105.78",
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL4128237",
+            "molecule_name": null,
+            "activity_type": "Activity",
+            "activity_value": "104.17",
+            "activity_units": "%",
+            "pchembl_value": null
+          }
+        ]
+      },
+      "uniprot": {
+        "uniprot_id": "Q9UBK2",
+        "protein_name": "Peroxisome proliferator-activated receptor gamma coactivator 1-alpha",
+        "gene_names": [
+          "PPARGC1A"
+        ],
+        "length": 798,
+        "molecular_weight": 91027,
+        "function": "Transcriptional coactivator for steroid receptors and nuclear receptors (PubMed:10713165, PubMed:20005308, PubMed:21376232, PubMed:28363985, PubMed:32433991). Greatly increases the transcriptional activity of PPARG and thyroid hormone receptor on the uncoupling protein promoter (PubMed:10713165, Pub",
+        "subcellular_location": [
+          "Nucleus",
+          "Nucleus, PML body",
+          "Nucleus",
+          "Cytoplasm",
+          "Nucleus",
+          "Nucleus",
+          "Nucleus, PML body",
+          "Nucleus"
+        ],
+        "has_structure": true,
+        "pdb_ids": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "druggability_score": 52.0
+    },
+    {
+      "symbol": "NFE2L2",
+      "name": "Nuclear factor erythroid 2-related factor 2",
+      "pathway": "oxidative stress",
+      "uniprot_id": "Q16236",
+      "known_drugs": [
+        "bardoxolone methyl"
+      ],
+      "open_targets": null,
+      "chembl": {
+        "chembl_target_id": "CHEMBL1075094",
+        "n_compounds": 3,
+        "compounds": [
+          {
+            "molecule_chembl_id": "CHEMBL252869",
+            "molecule_name": null,
+            "activity_type": "Ratio",
+            "activity_value": "4.0",
+            "activity_units": null,
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL2180482",
+            "molecule_name": "LAGASCATRIOL",
+            "activity_type": "Activity",
+            "activity_value": null,
+            "activity_units": null,
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL2180484",
+            "molecule_name": "ANDALUSOL",
+            "activity_type": "Activity",
+            "activity_value": null,
+            "activity_units": null,
+            "pchembl_value": null
+          }
+        ]
+      },
+      "uniprot": {
+        "uniprot_id": "Q16236",
+        "protein_name": "Nuclear factor erythroid 2-related factor 2",
+        "gene_names": [
+          "NFE2L2"
+        ],
+        "length": 605,
+        "molecular_weight": 67827,
+        "function": "Transcription factor that plays a key role in the response to oxidative stress: binds to antioxidant response (ARE) elements present in the promoter region of many cytoprotective genes, such as phase 2 detoxifying enzymes, and promotes their expression, thereby neutralizing reactive electrophiles (P",
+        "subcellular_location": [
+          "Cytoplasm, cytosol",
+          "Nucleus"
+        ],
+        "has_structure": true,
+        "pdb_ids": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "druggability_score": 46.5
+    },
+    {
+      "symbol": "SIRT6",
+      "name": "NAD-dependent deacetylase sirtuin-6",
+      "pathway": "SIRT",
+      "uniprot_id": "Q8N6T7",
+      "known_drugs": [],
+      "open_targets": null,
+      "chembl": {
+        "chembl_target_id": "CHEMBL3621029",
+        "n_compounds": 4,
+        "compounds": [
+          {
+            "molecule_chembl_id": "CHEMBL3288034",
+            "molecule_name": null,
+            "activity_type": "Inhibition",
+            "activity_value": "2.0",
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL3622695",
+            "molecule_name": null,
+            "activity_type": "Inhibition",
+            "activity_value": "0.8",
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL3622696",
+            "molecule_name": null,
+            "activity_type": "Inhibition",
+            "activity_value": "2.8",
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL3623254",
+            "molecule_name": null,
+            "activity_type": "Inhibition",
+            "activity_value": "4.0",
+            "activity_units": "%",
+            "pchembl_value": null
+          }
+        ]
+      },
+      "uniprot": {
+        "uniprot_id": "Q8N6T7",
+        "protein_name": "NAD-dependent protein deacylase sirtuin-6",
+        "gene_names": [
+          "SIRT6"
+        ],
+        "length": 355,
+        "molecular_weight": 39119,
+        "function": "NAD-dependent protein deacetylase, deacylase and mono-ADP-ribosyltransferase that plays an essential role in DNA damage repair, telomere maintenance, metabolic homeostasis, inflammation, tumorigenesis and aging (PubMed:18337721, PubMed:19135889, PubMed:19625767, PubMed:21362626, PubMed:21680843, Pub",
+        "subcellular_location": [
+          "Nucleus",
+          "Chromosome",
+          "Chromosome, telomere",
+          "Endoplasmic reticulum"
+        ],
+        "has_structure": true,
+        "pdb_ids": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "druggability_score": 45.0
+    },
+    {
+      "symbol": "ATG7",
+      "name": "Autophagy-related protein 7",
+      "pathway": "autophagy",
+      "uniprot_id": "O95152",
+      "known_drugs": [],
+      "open_targets": null,
+      "chembl": {
+        "chembl_target_id": "CHEMBL2321621",
+        "n_compounds": 10,
+        "compounds": [
+          {
+            "molecule_chembl_id": "CHEMBL2322194",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "10000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL2017005",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "100000.0",
+            "activity_units": "nM",
+            "pchembl_value": "4.00"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL1231160",
+            "molecule_name": "PEVONEDISTAT",
+            "activity_type": "IC50",
+            "activity_value": "1000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL4549327",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "100.0",
+            "activity_units": "nM",
+            "pchembl_value": "7.00"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL4586021",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "100.0",
+            "activity_units": "nM",
+            "pchembl_value": "7.00"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL4567153",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "50.0",
+            "activity_units": "nM",
+            "pchembl_value": "7.30"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL4543586",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "20.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL4436348",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "20.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL4466430",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "20.0",
+            "activity_units": "nM",
+            "pchembl_value": "7.70"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL4454053",
+            "molecule_name": null,
+            "activity_type": "IC50",
+            "activity_value": "20.0",
+            "activity_units": "nM",
+            "pchembl_value": "7.70"
+          }
+        ]
+      },
+      "uniprot": {
+        "uniprot_id": "O95152",
+        "protein_name": "Vesicle-trafficking protein SEC22c",
+        "gene_names": [
+          "SEC22C"
+        ],
+        "length": 303,
+        "molecular_weight": 34269,
+        "function": "May be involved in vesicle transport between the ER and the Golgi complex",
+        "subcellular_location": [
+          "Endoplasmic reticulum membrane"
+        ],
+        "has_structure": false,
+        "pdb_ids": []
+      },
+      "druggability_score": 42.0
+    },
+    {
+      "symbol": "RPTOR",
+      "name": "Raptor (mTORC1 component)",
+      "pathway": "mTOR",
+      "uniprot_id": "Q8N122",
+      "known_drugs": [],
+      "open_targets": null,
+      "chembl": {
+        "chembl_target_id": "CHEMBL3120040",
+        "n_compounds": 2,
+        "compounds": [
+          {
+            "molecule_chembl_id": "CHEMBL3120211",
+            "molecule_name": null,
+            "activity_type": "Activity",
+            "activity_value": null,
+            "activity_units": null,
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL5434330",
+            "molecule_name": null,
+            "activity_type": "Kd",
+            "activity_value": "20400.0",
+            "activity_units": "nM",
+            "pchembl_value": "4.69"
+          }
+        ]
+      },
+      "uniprot": {
+        "uniprot_id": "Q8N122",
+        "protein_name": "Regulatory-associated protein of mTOR",
+        "gene_names": [
+          "RPTOR"
+        ],
+        "length": 1335,
+        "molecular_weight": 149038,
+        "function": "Component of the mechanistic target of rapamycin complex 1 (mTORC1), an evolutionarily conserved central nutrient sensor that stimulates anabolic reactions and macromolecule biosynthesis to promote cellular biomass generation and growth (PubMed:12150925, PubMed:12150926, PubMed:12747827, PubMed:2440",
+        "subcellular_location": [
+          "Lysosome membrane",
+          "Cytoplasm",
+          "Cytoplasmic granule"
+        ],
+        "has_structure": true,
+        "pdb_ids": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "druggability_score": 40.0
+    },
+    {
+      "symbol": "TFAM",
+      "name": "Transcription factor A mitochondrial",
+      "pathway": "mitochondrial",
+      "uniprot_id": "Q00059",
+      "known_drugs": [],
+      "open_targets": null,
+      "chembl": {
+        "chembl_target_id": "CHEMBL6067181",
+        "n_compounds": 2,
+        "compounds": [
+          {
+            "molecule_chembl_id": "CHEMBL5653589",
+            "molecule_name": null,
+            "activity_type": "Kd",
+            "activity_value": "48.7",
+            "activity_units": "nM",
+            "pchembl_value": "7.31"
+          },
+          {
+            "molecule_chembl_id": "CHEMBL3752910",
+            "molecule_name": null,
+            "activity_type": "Kd",
+            "activity_value": "17018.59",
+            "activity_units": "nM",
+            "pchembl_value": "4.77"
+          }
+        ]
+      },
+      "uniprot": {
+        "uniprot_id": "Q00059",
+        "protein_name": "Transcription factor A, mitochondrial",
+        "gene_names": [
+          "TFAM"
+        ],
+        "length": 246,
+        "molecular_weight": 29097,
+        "function": "Binds to the mitochondrial light strand promoter and functions in mitochondrial transcription regulation (PubMed:29445193, PubMed:32183942). Component of the mitochondrial transcription initiation complex, composed at least of TFB2M, TFAM and POLRMT that is required for basal transcription of mitoch",
+        "subcellular_location": [
+          "Mitochondrion",
+          "Mitochondrion matrix, mitochondrion nucleoid"
+        ],
+        "has_structure": true,
+        "pdb_ids": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "druggability_score": 32.0
+    },
+    {
+      "symbol": "MAPK3",
+      "name": "MAPK/ERK2",
+      "pathway": "ERK",
+      "uniprot_id": "P27361",
+      "known_drugs": [],
+      "open_targets": null,
+      "chembl": {
+        "chembl_target_id": "CHEMBL4523619",
+        "n_compounds": 1,
+        "compounds": [
+          {
+            "molecule_chembl_id": "CHEMBL4571186",
+            "molecule_name": null,
+            "activity_type": "Inhibition",
+            "activity_value": null,
+            "activity_units": "%",
+            "pchembl_value": null
+          }
+        ]
+      },
+      "uniprot": {
+        "uniprot_id": "P27361",
+        "protein_name": "Mitogen-activated protein kinase 3",
+        "gene_names": [
+          "MAPK3"
+        ],
+        "length": 379,
+        "molecular_weight": 43136,
+        "function": "Serine/threonine kinase which acts as an essential component of the MAP kinase signal transduction pathway (PubMed:34497368). MAPK1/ERK2 and MAPK3/ERK1 are the 2 MAPKs which play an important role in the MAPK/ERK cascade. They participate also in a signaling cascade initiated by activated KIT and KI",
+        "subcellular_location": [
+          "Cytoplasm",
+          "Nucleus",
+          "Membrane, caveola",
+          "Cell junction, focal adhesion"
+        ],
+        "has_structure": true,
+        "pdb_ids": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "druggability_score": 30.5
+    },
+    {
+      "symbol": "CDKN2A",
+      "name": "Cyclin-dependent kinase inhibitor 2A (p16INK4a)",
+      "pathway": "cell cycle",
+      "uniprot_id": "P42771",
+      "known_drugs": [],
+      "open_targets": null,
+      "chembl": {
+        "chembl_target_id": "CHEMBL4680027",
+        "n_compounds": 2,
+        "compounds": [
+          {
+            "molecule_chembl_id": "CHEMBL4794721",
+            "molecule_name": null,
+            "activity_type": "Inhibition",
+            "activity_value": "32.0",
+            "activity_units": "%",
+            "pchembl_value": null
+          },
+          {
+            "molecule_chembl_id": "CHEMBL3643413",
+            "molecule_name": "LENIOLISIB",
+            "activity_type": "IC50",
+            "activity_value": "10000.0",
+            "activity_units": "nM",
+            "pchembl_value": null
+          }
+        ]
+      },
+      "uniprot": {
+        "uniprot_id": "P42771",
+        "protein_name": "Cyclin-dependent kinase inhibitor 2A",
+        "gene_names": [
+          "CDKN2A"
+        ],
+        "length": 156,
+        "molecular_weight": 16533,
+        "function": "Acts as a negative regulator of the proliferation of normal cells by interacting strongly with CDK4 and CDK6. This inhibits their ability to interact with cyclins D and to phosphorylate the retinoblastoma protein",
+        "subcellular_location": [
+          "Cytoplasm",
+          "Nucleus"
+        ],
+        "has_structure": true,
+        "pdb_ids": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "druggability_score": 30.0
+    }
+  ]
+}
