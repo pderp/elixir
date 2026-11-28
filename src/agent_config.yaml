@@ -1,0 +1,89 @@
+# Elixir V2 Agent Configuration
+# Disease-Specific Agentic AI Drug Discovery — Breast Cancer (BRCA)
+
+project: elixir-v2
+disease: breast_cancer
+seed: 42
+
+ai_model:
+  provider: openai  # openai | anthropic | custom
+  model: gpt-4o
+  api_key_env: OPENAI_API_KEY
+  base_url: null  # set for vLLM, Ollama, etc.
+  temperature: 0.2
+  max_tokens: 4096
+
+stages:
+  - name: stage0_data_acquisition
+    tool: src/stage0_data_acquisition.py
+    depends_on: []
+    params:
+      disease: breast_cancer
+      data_types:
+        - rna_seq
+        - clinical
+        - mirna
+        - methylation
+        - cnv
+      max_samples: null  # null = all
+
+  - name: stage1_literature
+    tool: src/stage1_literature_v2.py
+    depends_on: [stage0_data_acquisition]
+    params:
+      disease: breast cancer
+      max_papers: 500
+      top_n: 50
+
+  - name: stage2_multiomics
+    tool: src/stage2_multiomics_v2.py
+    depends_on: [stage0_data_acquisition, stage1_literature]
+    params:
+      fdr_threshold: 0.05
+      logfc_threshold: 1.0
+      top_deg: 200
+
+  - name: stage3_targets
+    tool: src/stage3_targets_v2.py
+    depends_on: [stage2_multiomics, stage1_literature]
+    params:
+      top_targets: 20
+
+  - name: stage4_screening
+    tool: src/stage4_screening_v2.py
+    depends_on: [stage3_targets]
+    params:
+      top_targets: 5
+      compounds_per_target: 50
+      docking_engine: gnina  # gnina | vina
+
+  - name: stage5_admet
+    tool: src/stage5_admet_v2.py
+    depends_on: [stage4_screening]
+    params:
+      safety_thresholds:
+        logp_max: 5.0
+        herg_ic50_min: 10.0  # uM
+        ames_mutagenicity: false
+        hepatotoxicity: false
+
+  - name: stage6_synthesis
+    tool: src/stage6_synthesis_v2.py
+    depends_on: [stage5_admet]
+    params:
+      max_steps: 10
+      top_candidates: 10
+
+  - name: stage7_validation
+    tool: src/stage7_validation.py
+    depends_on: [stage0_data_acquisition, stage2_multiomics, stage3_targets, stage6_synthesis]
+    params: {}
+
+stop_conditions:
+  - if stage0 downloads fail → switch to GEO bulk RNA-seq
+  - if AiZynthFinder models unavailable → fallback to BRICS + SA Score (V1 method)
+  - if GNINA unavailable → fallback to AutoDock Vina only
+  - if any stage produces 0 results → debug and retry with alternative parameters
+
+output_dir: runs
+log_dir: logs
